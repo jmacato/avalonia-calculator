@@ -593,7 +593,7 @@ namespace CalculatorApp.ViewModel.Common
                 new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressureAtmosphere, Factor = "1" },
                 new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressureBar, Factor = "0.9869232667160128" },
                 new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressureKiloPascal, Factor = "0.0098692326671601" },
-                new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressureMillimeterOfMercury, Factor = "0.0013155687145324" },
+                new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressureMillimeterOfMercury, Factor = "0.0013157896611399" },
                 new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressurePascal, Factor = "9.869232667160128e-6" },
                 new UnitData { CategoryId = ViewMode.Pressure, UnitId = UnitConverterUnits.PressurePSI, Factor = "0.068045961016531" }
             };
